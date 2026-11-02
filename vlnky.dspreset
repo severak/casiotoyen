@@ -25,18 +25,22 @@
             <labeled-knob x="445" y="75" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Attack" valueType="float" minValue="0.0" maxValue="4.0" value="0.01" >
+                <binding level="instrument" type="amp" parameter="ENV_ATTACK"/>
             </labeled-knob>
             <labeled-knob x="515" y="75" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Decay" valueType="float" minValue="0.0" maxValue="3" value="1" >
+                <binding level="instrument" type="amp" parameter="ENV_DECAY"/>
             </labeled-knob>
             <labeled-knob x="585" y="75" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Sustain" valueType="float" minValue="0.0" maxValue="1" value="1" >
+                <binding level="instrument" type="amp" parameter="ENV_SUSTAIN"/>
             </labeled-knob>
             <labeled-knob x="655" y="75" width="90" textSize="16" textColor="FF000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Release" valueType="float" minValue="0" maxValue="1" value="0.1">
+                <binding level="instrument" type="amp" parameter="ENV_RELEASE"/>
             </labeled-knob>
 
 
@@ -44,18 +48,22 @@
             <labeled-knob x="445" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="WtAttack" valueType="float" minValue="0.0" maxValue="4.0" value="0.01" >
+                <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_ATTACK"/>
             </labeled-knob>
             <labeled-knob x="515" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="WtDecay" valueType="float" minValue="0.0" maxValue="3" value="1" >
+                <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_DECAY"/>
             </labeled-knob>
             <labeled-knob x="585" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="WtSustain" valueType="float" minValue="0.0" maxValue="1" value="1" >
+                <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_SUSTAIN"/>
             </labeled-knob>
             <labeled-knob x="655" y="0" width="90" textSize="16" textColor="FF000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="WtRelease" valueType="float" minValue="0" maxValue="1" value="0.1">
+                <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_RELEASE"/>
             </labeled-knob>
 
             <!--
@@ -77,7 +85,7 @@
     <midi>
     </midi>
     <modulators>
-        <envelope attack="0.01" decay="3" sustain="0" release="0.1" scope="voice" modBehavior="set"  >
+        <envelope tags="wtenv" attack="0.01" decay="3" sustain="0" release="0.1" scope="voice" modBehavior="set"  >
             <binding type="general" level="group" tags="wt" parameter="OSCILLATOR_WAVETABLE_POSITION" translation="linear" translationOutputMin="0.0" translationOutputMax="1.0"/>
         </envelope>
     </modulators>
