@@ -4,7 +4,7 @@
         bgMode="top_left">
         <tab name="main">
 
-            <!-- wavetable selector -->
+            <!-- wavetable selector (does not work yet) -->
             <menu x="20" y="68" width="220" height="26" value="1">
                 <option name="Growl 01">
                     <binding type="amp" level="tag" identifier="growl" parameter="TAG_ENABLED"
@@ -22,22 +22,22 @@
 
 
             <!-- adsr -->
-            <labeled-knob x="445" y="75" width="90" textSize="16" textColor="AA000000"
+            <labeled-knob x="445" y="110" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Attack" valueType="float" minValue="0.0" maxValue="4.0" value="0.01" >
                 <binding level="instrument" type="amp" parameter="ENV_ATTACK"/>
             </labeled-knob>
-            <labeled-knob x="515" y="75" width="90" textSize="16" textColor="AA000000"
+            <labeled-knob x="515" y="110" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Decay" valueType="float" minValue="0.0" maxValue="3" value="1" >
                 <binding level="instrument" type="amp" parameter="ENV_DECAY"/>
             </labeled-knob>
-            <labeled-knob x="585" y="75" width="90" textSize="16" textColor="AA000000"
+            <labeled-knob x="585" y="110" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
-                          label="Sustain" valueType="float" minValue="0.0" maxValue="1" value="1" >
+                          label="Sustain" valueType="float" minValue="0.0" maxValue="1" value="0.5" >
                 <binding level="instrument" type="amp" parameter="ENV_SUSTAIN"/>
             </labeled-knob>
-            <labeled-knob x="655" y="75" width="90" textSize="16" textColor="FF000000"
+            <labeled-knob x="655" y="110" width="90" textSize="16" textColor="FF000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="Release" valueType="float" minValue="0" maxValue="1" value="0.1">
                 <binding level="instrument" type="amp" parameter="ENV_RELEASE"/>
@@ -52,12 +52,12 @@
             </labeled-knob>
             <labeled-knob x="515" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
-                          label="WtDecay" valueType="float" minValue="0.0" maxValue="3" value="1" >
+                          label="WtDecay" valueType="float" minValue="0.0" maxValue="3" value="2" >
                 <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_DECAY"/>
             </labeled-knob>
             <labeled-knob x="585" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
-                          label="WtSustain" valueType="float" minValue="0.0" maxValue="1" value="1" >
+                          label="WtSustain" valueType="float" minValue="0.0" maxValue="1" value="0" >
                 <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_SUSTAIN"/>
             </labeled-knob>
             <labeled-knob x="655" y="0" width="90" textSize="16" textColor="FF000000"
@@ -77,7 +77,7 @@
     </ui>
     <groups attack="0.000" decay="25" sustain="1.0" release="0.430" volume="-6dB">
         <group tags="wt,sineskew" wavetableFrameInterpolation="true" wavetablePosition="0">
-            <oscillator waveform="wavetable" wavetableFile="vlnky/sineskew.wav"  loNote="29" hiNote="89"  />
+            <oscillator waveform="wavetable" wavetableFile="vlnky/pluck3.wav"  loNote="29" hiNote="89"  />
         </group>
     </groups>
     <effects>
