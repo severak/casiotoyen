@@ -6,18 +6,92 @@
 
             <!-- wavetable selector (does not work yet) -->
             <menu x="20" y="68" width="220" height="26" value="1">
-                <option name="Growl 01">
-                    <binding type="amp" level="tag" identifier="growl" parameter="TAG_ENABLED"
-                             translation="fixed_value" translationValue="true"/>
-                    <binding type="amp" level="tag" identifier="fm"    parameter="TAG_ENABLED"
-                             translation="fixed_value" translationValue="false"/>
+                <option name="pluck3">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="false"/>
                 </option>
-                <option name="FM 01">
-                    <binding type="amp" level="tag" identifier="growl" parameter="TAG_ENABLED"
-                             translation="fixed_value" translationValue="false"/>
-                    <binding type="amp" level="tag" identifier="fm"    parameter="TAG_ENABLED"
-                             translation="fixed_value" translationValue="true"/>
+                <option name="pluck4">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="false"/>
                 </option>
+                <option name="pluck5">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="false"/>
+                </option>
+                <option name="pwm1">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="false"/>
+                </option>
+                <option name="sineskew">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="false"/>
+                </option>
+                <option name="slapbass">
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck3" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck4" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pluck5" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="pwm1" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="sineskew" translation="fixed_value"
+                             translationValue="false"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="slapbass" translation="fixed_value"
+                             translationValue="true"/>
+                </option>
+
+
             </menu>
 
 
@@ -60,7 +134,7 @@
                           label="WtSustain" valueType="float" minValue="0.0" maxValue="1" value="0" >
                 <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_SUSTAIN"/>
             </labeled-knob>
-            <labeled-knob x="655" y="0" width="90" textSize="16" textColor="FF000000"
+            <labeled-knob x="655" y="0" width="90" textSize="16" textColor="AA000000"
                           trackForegroundColor="CC000000" trackBackgroundColor="66999999"
                           label="WtRelease" valueType="float" minValue="0" maxValue="1" value="0.1">
                 <binding level="instrument" type="modulator" modulatorTags="wtenv" parameter="ENV_RELEASE"/>
@@ -76,8 +150,23 @@
         </tab>
     </ui>
     <groups attack="0.000" decay="25" sustain="1.0" release="0.430" volume="-6dB">
-        <group tags="wt,sineskew" wavetableFrameInterpolation="true" wavetablePosition="0">
+        <group tags="wt,pluck3" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
             <oscillator waveform="wavetable" wavetableFile="vlnky/pluck3.wav"  loNote="29" hiNote="89"  />
+        </group>
+        <group tags="wt,pluck4" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
+            <oscillator waveform="wavetable" wavetableFile="vlnky/pluck4.wav"  loNote="29" hiNote="89"  />
+        </group>
+        <group tags="wt,pluck5" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
+            <oscillator waveform="wavetable" wavetableFile="vlnky/pluck5.wav"  loNote="29" hiNote="89"  />
+        </group>
+        <group tags="wt,pwm1" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
+            <oscillator waveform="wavetable" wavetableFile="vlnky/pwm1.wav"  loNote="29" hiNote="89"  />
+        </group>
+        <group tags="wt,sineskew" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
+            <oscillator waveform="wavetable" wavetableFile="vlnky/sineskew.wav"  loNote="29" hiNote="89"  />
+        </group>
+        <group tags="wt,slapbass" wavetableFrameInterpolation="true" wavetablePosition="0" enabled="false">
+            <oscillator waveform="wavetable" wavetableFile="vlnky/slapbass.wav"  loNote="29" hiNote="89"  />
         </group>
     </groups>
     <effects>
