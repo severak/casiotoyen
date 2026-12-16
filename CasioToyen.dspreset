@@ -40,35 +40,10 @@
                     <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,kalimba,klaviphon,taisho,doobidoobah,aaa,groan_fade"
                              translation="fixed_value" translationValue="false"/>
                 </option>
-                <option name="Noise">
-                    <binding type="general" level="group" parameter="ENABLED" tags="noise" translation="fixed_value"
-                             translationValue="true"/>
-                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,krystal,kalimba,klaviphon,groan,taisho,doobidoobah,aaa,groan_fade"
-                             translation="fixed_value" translationValue="false"/>
-                </option>
-
-                <option name="Groan Tube">
-                    <binding type="general" level="group" parameter="ENABLED" tags="groan" translation="fixed_value"
-                             translationValue="true"/>
-                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,krystal,noise,kalimba,klaviphontaisho,doobidoobah,aaa,groan_fade"
-                             translation="fixed_value" translationValue="false"/>
-                </option>
-                <option name="Groan Crystal">
-                    <binding type="general" level="group" parameter="ENABLED" tags="groan_fade,krystal" translation="fixed_value"
-                             translationValue="true"/>
-                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,taisho,kalimba,klaviphon,doobidoobah,aaa,groan"
-                             translation="fixed_value" translationValue="false"/>
-                </option>
                 <option name="Taishogoto">
                     <binding type="general" level="group" parameter="ENABLED" tags="taisho" translation="fixed_value"
                              translationValue="true"/>
                     <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,doobidoobah,aaa,groan_fade"
-                             translation="fixed_value" translationValue="false"/>
-                </option>
-                <option name="Doo Bee Doo Bah">
-                    <binding type="general" level="group" parameter="ENABLED" tags="doobidoobah" translation="fixed_value"
-                             translationValue="true"/>
-                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,taisho,aaa,groan_fade"
                              translation="fixed_value" translationValue="false"/>
                 </option>
                 <option name="Aaa">
@@ -77,12 +52,31 @@
                     <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,taisho,doobidoobah,groan_fade"
                              translation="fixed_value" translationValue="false"/>
                 </option>
-                <option name="tAAAisho">
-                    <binding type="general" level="group" parameter="ENABLED" tags="aaa,taisho" translation="fixed_value"
+                <option name="Groan Tube">
+                    <binding type="general" level="group" parameter="ENABLED" tags="groan" translation="fixed_value"
                              translationValue="true"/>
-                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,doobidoobah,groan_fade"
+                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,krystal,noise,kalimba,klaviphontaisho,doobidoobah,aaa,groan_fade"
                              translation="fixed_value" translationValue="false"/>
                 </option>
+
+                <option name="Noise">
+                    <binding type="general" level="group" parameter="ENABLED" tags="noise" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,krystal,kalimba,klaviphon,groan,taisho,doobidoobah,aaa,groan_fade"
+                             translation="fixed_value" translationValue="false"/>
+                </option>
+
+
+                <option name="Groan Crystal">
+                    <binding type="general" level="group" parameter="ENABLED" tags="groan_fade,krystal" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,taisho,kalimba,klaviphon,doobidoobah,aaa,groan"
+                             translation="fixed_value" translationValue="false"/>
+                </option>
+
+
+
+
                 <option name="Groan Piano">
                     <binding type="general" level="group" parameter="ENABLED" tags="piano,groan_fade" translation="fixed_value"
                              translationValue="true"/>
@@ -96,6 +90,20 @@
                     <binding type="general" level="group" parameter="ENABLED"
                              tags="piano,saw,sine,klaviphon,kalimba,krystal,noise,groan,taisho,doobidoobah,aaa" translation="fixed_value"
                              translationValue="false"/>
+                </option>
+
+                <option name="tAAAisho">
+                    <binding type="general" level="group" parameter="ENABLED" tags="aaa,taisho" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,doobidoobah,groan_fade"
+                             translation="fixed_value" translationValue="false"/>
+                </option>
+
+                <option name="Doo Bee Doo Bah">
+                    <binding type="general" level="group" parameter="ENABLED" tags="doobidoobah" translation="fixed_value"
+                             translationValue="true"/>
+                    <binding type="general" level="group" parameter="ENABLED" tags="piano,melodica,saw,sine,noise,groan,krystal,klaviphon,kalimba,taisho,aaa,groan_fade"
+                             translation="fixed_value" translationValue="false"/>
                 </option>
             </menu>
 
